@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cevn3nij0uh0c"
+path="res://.godot/imported/clip clop.mp3-1ddc0dc3f429c58c21b9abe1418b6a6b.mp3str"
+
+[deps]
+
+source_file="res://assets/clip clop.mp3"
+dest_files=["res://.godot/imported/clip clop.mp3-1ddc0dc3f429c58c21b9abe1418b6a6b.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,61 @@
+[gd_scene load_steps=9 format=3 uid="uid://iggg2r73rut"]
+
+[ext_resource type="Texture2D" uid="uid://dvqetyrbb3g4m" path="res://assets/track2.png" id="1_s1rm4"]
+[ext_resource type="PackedScene" uid="uid://dddh6ma514l0u" path="res://assets/Deer/deer.tscn" id="2_ur0e5"]
+[ext_resource type="PackedScene" uid="uid://br1ga3g40340r" path="res://assets/Theto/Theto.tscn" id="3_cb0s1"]
+[ext_resource type="PackedScene" uid="uid://c55e5mbejobhy" path="res://assets/HitTheLean/HTL.tscn" id="4_idyj8"]
+[ext_resource type="PackedScene" uid="uid://4kug3b4an12k" path="res://assets/GlorpShit/glorpShit.tscn" id="5_idyj8"]
+[ext_resource type="AudioStream" path="D:/Godot_Projects/4.4.1 Projects/horse_game_yuki/assets/short uma.mp3" id="6_1b4qh"]
+[ext_resource type="AudioStream" path="D:/Godot_Projects/4.4.1 Projects/horse_game_yuki/assets/clip clop.mp3" id="7_qcf88"]
+
+[sub_resource type="Curve2D" id="Curve2D_ur0e5"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -315, 5, 0, 0, 0, 0, -295, -75, 0, 0, 0, 0, -222, -137, 0, 0, 0, 0, -91, -166, 0, 0, 0, 0, 58, -174, 0, 0, 0, 0, 238, -170, 0, 0, 0, 0, 379, -97, 0, 0, 0, 0, 403, 14, 0, 0, 0, 0, 344, 134, 0, 0, 0, 0, 230, 176, 0, 0, 0, 0, 66, 194, 0, 0, 0, 0, -72, 189, 0, 0, 0, 0, -200, 168, 0, 0, 0, 0, -313, 113, 0, 0, 0, 0, -315, 8)
+}
+point_count = 15
+
+[node name="Main Scene" type="Node2D"]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="Track2" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(-3, -3)
+scale = Vector2(4.58796, 4.88477)
+texture = ExtResource("1_s1rm4")
+
+[node name="Starting Node" type="Node" parent="."]
+
+[node name="Deer" parent="Starting Node" instance=ExtResource("2_ur0e5")]
+position = Vector2(-546, -13)
+scale = Vector2(0.5, 0.5)
+speed = 100.0
+
+[node name="HTL" parent="Starting Node" instance=ExtResource("4_idyj8")]
+
+[node name="Theto" parent="Starting Node" instance=ExtResource("3_cb0s1")]
+
+[node name="GlorpShit" parent="Starting Node" instance=ExtResource("5_idyj8")]
+
+[node name="Race Paths" type="Node2D" parent="."]
+
+[node name="Inside" type="Path2D" parent="Race Paths"]
+curve = SubResource("Curve2D_ur0e5")
+
+[node name="Middle" type="Path2D" parent="Race Paths"]
+position = Vector2(-33, -7)
+scale = Vector2(1.23994, 1.23994)
+curve = SubResource("Curve2D_ur0e5")
+
+[node name="Outside" type="Path2D" parent="Race Paths"]
+position = Vector2(-44, -5)
+scale = Vector2(1.42857, 1.42857)
+curve = SubResource("Curve2D_ur0e5")
+
+[node name="background music" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("6_1b4qh")
+autoplay = true
+
+[node name="cloping" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("7_qcf88")
+autoplay = true

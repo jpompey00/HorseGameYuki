@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c53247sb6kbbd"
+path="res://.godot/imported/[Uma Musume] Umapyoi Densetsu (Lyrics_Color Coded).mp3-8e812f60d4f293cb8d2522de7e6bad29.mp3str"
+
+[deps]
+
+source_file="res://assets/[Uma Musume] Umapyoi Densetsu (Lyrics_Color Coded).mp3"
+dest_files=["res://.godot/imported/[Uma Musume] Umapyoi Densetsu (Lyrics_Color Coded).mp3-8e812f60d4f293cb8d2522de7e6bad29.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

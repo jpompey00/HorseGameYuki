@@ -1,0 +1,29 @@
+[gd_scene load_steps=5 format=3 uid="uid://4kug3b4an12k"]
+
+[ext_resource type="Script" uid="uid://blmo2trbrwn3o" path="res://assets/GlorpShit/GlorpShit.cs" id="1_ulq2j"]
+[ext_resource type="Texture2D" uid="uid://barlknoxya3qg" path="res://assets/GlorpShit/Race_glorpShitIcon.png" id="2_ulq2j"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xktmq"]
+size = Vector2(359, 273.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dnao7"]
+size = Vector2(169, 91.5)
+
+[node name="GlorpShit" type="Node2D"]
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_ulq2j")
+
+[node name="RaceDeerIcon" type="Sprite2D" parent="."]
+texture = ExtResource("2_ulq2j")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(2, -10)
+shape = SubResource("RectangleShape2D_xktmq")
+
+[node name="Area2D2" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
+position = Vector2(-260, -192)
+shape = SubResource("RectangleShape2D_dnao7")

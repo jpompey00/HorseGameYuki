@@ -1,0 +1,29 @@
+[gd_scene load_steps=5 format=3 uid="uid://c55e5mbejobhy"]
+
+[ext_resource type="Script" uid="uid://vbykfelewrk" path="res://assets/HitTheLean/HTL.cs" id="1_l345w"]
+[ext_resource type="Texture2D" uid="uid://cfxs378uf6iil" path="res://assets/HitTheLean/Race_HTLIcon.png" id="2_l345w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xktmq"]
+size = Vector2(359, 273.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dnao7"]
+size = Vector2(169, 91.5)
+
+[node name="HTL" type="Node2D"]
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_l345w")
+
+[node name="RaceDeerIcon" type="Sprite2D" parent="."]
+texture = ExtResource("2_l345w")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(2, -10)
+shape = SubResource("RectangleShape2D_xktmq")
+
+[node name="Area2D2" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
+position = Vector2(-260, -192)
+shape = SubResource("RectangleShape2D_dnao7")
